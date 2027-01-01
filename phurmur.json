@@ -1,0 +1,12 @@
+{
+  "id": "assign",
+  "name": "Assigned topics",
+  "version": "1.0.0",
+  "description": "Moderators share the work: a topic is given to one of them, who marks it as handled.",
+  "api": 1,
+  "capabilities": ["pages", "database", "notifications"],
+  "settings": [
+    { "key": "public", "label": "Show everyone who is looking at a topic", "type": "checkbox", "default": false }
+  ],
+  "styles": ["assign.css"]
+}
