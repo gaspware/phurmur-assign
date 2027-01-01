@@ -1,0 +1,8 @@
+.assign { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem 1rem; padding: .6rem .9rem; border: 1px dashed var(--ph-line); border-radius: var(--ph-radius); }
+.assign-now { display: flex; flex-wrap: wrap; align-items: center; gap: .3rem .5rem; margin: 0; }
+.assign .by { gap: .4rem; }
+.assign .avatar, .assign-now .avatar { width: 1.6rem; height: 1.6rem; font-size: .8rem; }
+.assign summary { cursor: pointer; color: var(--ph-link); }
+.assign details[open] { flex-basis: 100%; }
+.assign details form { margin-top: .5rem; }
+.assign select { width: auto; }
